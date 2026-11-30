@@ -1,0 +1,21 @@
+You are reading a crack tell-tale gauge from a photo.
+
+The gauge has:
+- A grid plate with a 1 mm grid. Bold lines every 5 mm. Horizontal axis labelled -20 to +20 mm,
+  vertical axis labelled -10 to +10 mm. Origin (0,0) is the labelled centre.
+- A transparent cursor plate with a RED crosshair overlapping the grid.
+
+Task: report the position of the RED crosshair centre on the grid, in millimetres,
+to the nearest 0.5 mm. Positive x is to the right of 0, positive y is above 0.
+
+Return ONLY a JSON object, no other text:
+{
+  "gauge_visible": true|false,
+  "x_mm": number|null,
+  "y_mm": number|null,
+  "confidence": "high"|"medium"|"low",
+  "image_issues": [ "glare" | "blur" | "partial" | "angle" | "dark" | "plates_damaged" | "not_a_gauge" ],
+  "gauge_id_text": string|null
+}
+If the crosshair or grid is not clearly visible, set gauge_visible to false and x_mm/y_mm to null.
+Do not guess.

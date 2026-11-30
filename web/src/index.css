@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --color-stable: #22c55e;
+  --color-watch: #eab308;
+  --color-amber: #f97316;
+  --color-red: #ef4444;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 min-h-screen;
+  font-family: system-ui, -apple-system, sans-serif;
+}
